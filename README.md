@@ -1,4 +1,4 @@
-# dsh-pm-mpp-sync
+# dsh-mpp-sync
 
 极简 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 插件：每次 DSH 启动（profile 加载）时，
 在 `apply(ctx)` 启动钩子里延迟 `delayMs`（默认 3000ms）spawn 项目管理器工作台的 `collector/sync-mpp.mjs`，
@@ -23,7 +23,7 @@
 ### 方式一：从 GitHub 安装插件
 
 ```bash
-dsh plugin add github:ORIOW/dsh-pm-mpp-sync
+dsh plugin add github:ORIOW/dsh-mpp-sync
 ```
 
 或在 DSH 桌面端「插件（Plugins）→ Add plugin」填入仓库/npm 包名。
@@ -34,8 +34,8 @@ dsh plugin add github:ORIOW/dsh-pm-mpp-sync
 
 ```yaml
 - insert:
-    - id: pm-mpp-sync
-      name: 'dsh-pm-mpp-sync'
+    - id: dsh-mpp-sync
+      name: 'dsh-mpp-sync'
       config:
         projectRoot: 'D:/dsh-projects/project_manager'   # 你的工作台目录（必填，除非插件装在工作台目录内）
         delayMs: 3000

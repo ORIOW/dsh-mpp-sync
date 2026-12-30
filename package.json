@@ -1,6 +1,6 @@
 {
-  "name": "dsh-pm-mpp-sync",
-  "version": "1.0.1",
+  "name": "dsh-mpp-sync",
+  "version": "1.1.0",
   "description": "DSH 插件：每次 DSH 启动后只读同步 MS Project (.mpp) 进展到项目管理器工作台 data/mpp.json",
   "type": "module",
   "main": "./index.mjs",
@@ -17,12 +17,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ORIOW/dsh-pm-mpp-sync.git"
+    "url": "git+https://github.com/ORIOW/dsh-mpp-sync.git"
   },
   "bugs": {
-    "url": "https://github.com/ORIOW/dsh-pm-mpp-sync/issues"
+    "url": "https://github.com/ORIOW/dsh-mpp-sync/issues"
   },
-  "homepage": "https://github.com/ORIOW/dsh-pm-mpp-sync#readme",
+  "homepage": "https://github.com/ORIOW/dsh-mpp-sync#readme",
   "keywords": [
     "dsh",
     "dsh-plugin",

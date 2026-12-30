@@ -1,8 +1,8 @@
 # DSH bundle 注册片段：安装本插件时由插件管理器写入 profile 的 cordis.patch.yml。
 # projectRoot 指向你的项目管理器工作台目录（含 collector/sync-mpp.mjs），按需放开注释填写。
 - insert:
-    - id: pm-mpp-sync
-      name: 'dsh-pm-mpp-sync'
+    - id: dsh-mpp-sync
+      name: 'dsh-mpp-sync'
       config:
         delayMs: 3000
         # projectRoot: 'D:/dsh-projects/project_manager'

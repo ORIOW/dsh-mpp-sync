@@ -1,5 +1,5 @@
 /**
- * dsh-pm-mpp-sync — 项目管理器：每次 DSH 启动（profile 加载）后只读同步 MS Project 文件（.mpp）。
+ * dsh-mpp-sync — 项目管理器：每次 DSH 启动（profile 加载）后只读同步 MS Project 文件（.mpp）。
  *
  * 生命周期：DSH 加载 profile 时 Cordis 调用本模块的 apply(ctx)（文档「插件与生命周期」：
  * 依赖就绪即执行 apply）。延迟 delayMs（默认 3s）等宿主启动稳定后 spawn
@@ -12,7 +12,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-export const name = 'pm-mpp-sync'
+export const name = 'dsh-mpp-sync'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 const DEFAULT_ROOT = path.resolve(HERE, '..')
